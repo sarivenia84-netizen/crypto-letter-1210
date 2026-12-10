@@ -4,7 +4,7 @@
 
 # Letter to Your Future Self: One Crypto Lesson
 
-A one-paragraph letter to a future self about one crypto lesson — the LUNA crash of May 2022 — what it cost, and the line to hold on to.
+A one-paragraph letter to a future self about one crypto lesson — the LUNA collapse of May 2022 — what it cost, and the line to hold on to.
 
 main.py writes the entry text to /output/entry.txt for this make.fun bounty.
 
